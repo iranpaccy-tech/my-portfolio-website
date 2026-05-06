@@ -625,6 +625,7 @@ a:hover {
     background: linear-gradient(135deg, #10b23e, #0a7a2d);
     border-radius: 50%;
     flex-shrink: 0;
+    color: white;
 }
 
 .detail-content h4 {
@@ -748,6 +749,7 @@ a:hover {
     border-radius: 6px;
     width: 35px;
     height: 35px;
+    color: white;
 }
 
 .social-username {
