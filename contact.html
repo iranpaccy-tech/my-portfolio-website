@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><img src="PPOOLOGO.png" alt="logos" class="logos"></a>
+            </div>
+            <nav class="nav">
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-list" id="navList">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="skills.html">Skills</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="contact-section">
+            <div class="container">
+                <h2>Get In Touch</h2>
+                <p class="section-intro">I'd love to hear from you! Whether you have a project in mind or just want to say hello, feel free to reach out.</p>
+
+                <div class="contact-wrapper">
+                    <div class="contact-form-container">
+                        <h3>Send Me a Message</h3>
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="3" required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+                        
+                        <div class="contact-details-box">
+                            <div class="detail-row">
+                                <span class="detail-icon">✉️</span>
+                                <div class="detail-content">
+                                    <h4>Email</h4>
+                                    <p><a href="mailto:iranpaccy@gmail.com">iranpaccy@gmail.com</a></p>
+                                </div>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-icon">📞</span>
+                                <div class="detail-content">
+                                    <h4>Phone</h4>
+                                    <p><a href="tel:+250796908272">+250 796 908 272</a></p>
+                                </div>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+  <path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z" fill="currentColor"/>
+</svg></span>
+                                <div class="detail-content">
+                                    <h4>Location</h4>
+                                    <p>Busanza, Kigali, Rwanda</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <h4>Follow Me</h4>
+                            <div class="social-cards">
+                                <a href="https://instagram.com/paccy.iran.398" target="_blank" class="social-card instagram">
+                                    <span class="social-icon">📷</span>
+                                    <span class="social-username">@paccy.iran.398</span>
+                                </a>
+                                <a href="https://linkedin.com/in/iranpaccy" target="_blank" class="social-card linkedin">
+                                    <span class="social-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#0077B5">
+  <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" style="color: black;"/>
+</svg></span>
+                                    <span class="social-username">IRANKUNDA PACIFIQUE</span>
+                                </a>
+                                <a href="https://github.com/iranpaccy-tech" target="_blank" class="social-card github">
+                                    <span class="social-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+</svg></span>
+                                    <span class="social-username">iranpaccy-tech</span>
+                                </a>
+                                <a href="https://twitter.com/iranpaccy" target="_blank" class="social-card twitter">
+                                    <span class="social-icon">𝕏</span>
+                                    <span class="social-username">@iranpaccy</span>
+                                </a>
+                                <a href="https://wa.me/250796908272" target="_blank" class="social-card whatsapp">
+                                    <span class="social-icon">💬</span>
+                                    <span class="social-username">+250 796 908 272</span>
+                                </a>
+                                <a href="https://behance.net/iranpaccy" target="_blank" class="social-card behance">
+                                    <span class="social-icon">🎨</span>
+                                    <span class="social-username">iranpaccy</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About</h4>
+                    <p>A passionate developer creating beautiful and functional web experiences.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="skills.html">Skills</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow</h4>
+                    <ul class="social-links">
+                        <li><a href="#" target="_blank">LinkedIn</a></li>
+                        <li><a href="#" target="_blank">GitHub</a></li>
+                        <li><a href="#" target="_blank">Twitter</a></li>
+                    </ul>
+                </div>
+            </div>
+           
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
