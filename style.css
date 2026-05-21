@@ -35,7 +35,12 @@ body {
 }
 
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
     font-weight: 600;
     margin-bottom: 10px;
 }
@@ -442,7 +447,7 @@ a:hover {
     width: 100%;
     height: 8px;
     background-color: var(--border-color);
-    border-radius: 10px;]
+    border-radius: 10px;
     overflow: hidden;
 }
 
@@ -677,6 +682,7 @@ a:hover {
 .contact-info-simple a:hover {
     color: #0a7a2d;
 }
+
 .social-links,
 .social-links-vertical {
     list-style: none;
@@ -978,55 +984,53 @@ a:hover {
     }
 }
 
-    .contact-form {
-        padding: 25px;
-    }
-
-    .contact-info-simple
-
-    .hero-image img {
-        max-width: 100%;
-        height: auto;
-    }
-
-    .about-content {
-        grid-template-columns: 1fr;
-        gap: 30px;
-    }
-
-    .project-card-large {
-        grid-template-columns: 1fr;
-    }
-
-    .project-card-large:nth-child(even) {
-        grid-template-columns: 1fr;
-        direction: ltr;
-    }
-
-    .contact-wrapper {
-        grid-template-columns: 1fr;
-        gap: 30px;
-        max-width: 100%;
-    }
-
-    .contact-form {
-        padding: 25px;
-    }
-
-    .projects-grid {
-        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-        gap: 20px;
-    }
-
-    .project-links {
-        flex-direction: column;
-    }
-
-    .btn {
-        padding: 10px 20px;
-        font-size: 0.95rem;
-    }
+.contact-form {
+    padding: 25px;
 }
+
+.contact-info-simple .hero-image img {
+    max-width: 100%;
+    height: auto;
+}
+
+.about-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+.project-card-large {
+    grid-template-columns: 1fr;
+}
+
+.project-card-large:nth-child(even) {
+    grid-template-columns: 1fr;
+    direction: ltr;
+}
+
+.contact-wrapper {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    max-width: 100%;
+}
+
+.contact-form {
+    padding: 25px;
+}
+
+.projects-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.project-links {
+    flex-direction: column;
+}
+
+.btn {
+    padding: 10px 20px;
+    font-size: 0.95rem;
+}
+
 
 @media (max-width: 576px) {
     .container {
@@ -1142,7 +1146,8 @@ a:hover {
         height: 40px;
     }
 }
-.logos{
+
+.logos {
     height: 50px;
     width: 80px;
     border-radius: 10px;
